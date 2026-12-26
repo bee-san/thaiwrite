@@ -1,6 +1,6 @@
 # ThaiWrite
 
-[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://characterdictionary.tokyo/discord)
 
 ThaiWrite is an Android app for memorising the Thai writing system with a writing-first workflow. It teaches the core alphabet in locked baby steps, checks handwriting on device with ML Kit, schedules reviews with FSRS, and includes a tiny starter deck of Thai family words and names.
 
